@@ -1,0 +1,12 @@
+replicaCount: 2
+
+image:
+  tag: "REPLACE_WITH_GIT_SHA"
+
+resources:
+  requests:
+    cpu: 200m
+    memory: 256Mi
+  limits:
+    cpu: 500m
+    memory: 512Mi
